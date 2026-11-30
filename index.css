@@ -1,15 +1,20 @@
 body {
     margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
 
    
 }
 .card{
-    width: 50%;
+    width: 40%;
     margin: 0 auto;
     background: #0d0449;
     padding: 2.5rem 1rem;
     border-radius: 10px;
     color: #fff;
+    
 }
 
 #btn-password-generator{
